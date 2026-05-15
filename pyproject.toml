@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envforge"
+version = "1.0.0"
+description = "🔐 EnvForge - Lightweight Environment Variables Intelligent Management Engine CLI | 轻量级环境变量智能管理引擎"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "SOLO Agent", email = "solo-agent@example.com"}
+]
+keywords = [
+    "environment-variables",
+    "dotenv",
+    "cli",
+    "configuration",
+    "secrets-management",
+    "encryption",
+    "devops"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov>=4.0"]
+
+[project.scripts]
+envforge = "envforge.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/gitstq/EnvForge"
+Repository = "https://github.com/gitstq/EnvForge"
+Issues = "https://github.com/gitstq/EnvForge/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["envforge*"]
+
+[tool.setuptools.package-data]
+envforge = ["py.typed"]
